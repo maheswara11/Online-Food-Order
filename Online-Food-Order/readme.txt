@@ -1,7 +1,3 @@
-Free Download Source Code "Online Food Ordering System"
-
-FIRST Download
-
 1.XAMPP
 
 2."TEXT EDITOR" NOTEPAD++ OR SUBLIME TEXT 3 / ETC.
@@ -22,7 +18,5 @@ FIRST Download
 
 7.Run the script http://localhost/Online-Food-Order
 
-admin: Aditi Naik/ aditi   
+admin: Aditi Naik/ aditi
 user: birju/ Birju123@
-
-Subcribe my channel thank You,,,,
